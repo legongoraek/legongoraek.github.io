@@ -1,5 +1,5 @@
 # Estado del proyecto - legongoraek.github.io
-_Ultima actualizacion: 2026-10-11 09:30_
+_Ultima actualizacion: 2026-12-08_
 
 ## Hecho
 - Todo commiteado y pusheado a origin/main (ultimo commit `1848504`; `git status -sb` sin diferencias con origin).
@@ -16,22 +16,23 @@ _Ultima actualizacion: 2026-10-11 09:30_
   - ES revisado en navegador local (`python -m http.server`), tambien a 375px de ancho: 7 tarjetas de experiencia y sin scroll horizontal.
   - EN validado solo parseando el DOM; no se reviso visualmente.
 
-- Los cambios que necesita el asistente (`data/profile.json` del repo portfolio-assistant) quedaron anotados en `D:\Proyectos\portfolio-assistant\.claude\ESTADO.md`, no aqui.
+- La sincronizacion de `data/profile.json` en portfolio-assistant ya esta hecha en su `main` (proyectos, fechas, URLs y lenguaje neutro; comprobado 2026-12-08 con `git show HEAD:data/profile.json`).
+- Los pendientes de este repo viven en `pendiente.md` (raiz).
 
 ## En curso
 - Nada.
 
 ## Pendiente
-- Confirmar si el link de la tarjeta "Portfolio Assistant" debe ir a https://portfolio-assistant-six.vercel.app en vez del sitio Astro. El widget compartido ya se carga desde ese dominio; ver la etiqueta script al final de index.html y en.html.
-- Opcional: revisar visualmente en.html (desktop y mobile).
+- Ver `pendiente.md` en la raiz del repo (fuente unica de pendientes).
 
 ## Decisiones y contexto
 - Fuente para puestos, fechas y responsabilidades: los CVs del usuario en `Downloads\CV`. Para el timeline se usa `Luis_Enrique_Gongora_CV_Full_Stack_Con_Foto.pdf` (este portafolio es de desarrollo) y, para la experiencia de ingenieria, el lenguaje neutro de `Luis_Enrique_Gongora_Ek_CV.pdf` v2026.09.29.2.
 - Sin enfasis biomedico (decision del usuario del 2026-09-29): se escribe "110 equipos criticos", "proyectos de campo" y "equipo especializado".
+- Regla del usuario (2026-12-08): lo pendiente se guarda siempre en `pendiente.md` de cada repositorio.
 - No se inventan bloques de "Impacto" sin una fuente que los respalde.
 - No se trae nada del repo D:\Proyectos\portfolio (sitio Astro) ni se anotan aqui sus pendientes (indicacion del usuario, 2026-10-11).
 - Se respeta el formato de tarjeta existente (h3 + p + ul + project-links).
 - El mensaje del commit `2c3dcf9` dice "Medular AI", pero el contenido usa "RIS PACS AI". No se reescribio porque ya estaba publicado.
 
 ## Siguiente paso concreto
-- Preguntar al usuario por el link de la tarjeta Portfolio Assistant; si no hay nada mas, el proyecto queda al dia.
+- Atender el primer punto de `pendiente.md`.
