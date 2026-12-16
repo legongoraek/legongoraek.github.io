@@ -1,5 +1,7 @@
 # Portafolio Luis Enrique Góngora Ek
 
+El portafolio principal está en [español](https://legongoraek.me/) e [inglés](https://legongoraek.me/en/). Esta versión conserva los enlaces históricos y redirige al idioma correspondiente.
+
 Sitio estático construido con HTML, CSS y JavaScript; el contenido parte de `index.html`.
 
 ## Características
