@@ -47,7 +47,7 @@ Luis Enrique Góngora Ek builds scalable web and mobile systems. The portfolio h
 - WhatsBot: provider-agnostic WhatsApp platform with a multi-line inbox, automations, AI agents, and human support handoff. https://whats-bot-sepia.vercel.app/
 - Moments: digital invitations for weddings, quinceañeras, and events, with RSVP and guest management. https://moments-bay-omega.vercel.app/
 - LicitaBot: monitoring and sector classification of public procurement notices from ComprasMX. https://licitabot-kohl.vercel.app/
-- PONIA: AI consulting and automation for businesses in Mexico. https://ponia-omega.vercel.app/
+- PONIA: AI consulting and automation for businesses in Mexico. https://ponia.online/
 - MapUniversity: university benefits map with location and category search, plus administration tools. https://mapuniversity.vercel.app/
 - FindMyJob: private job-search dashboard with application stages, follow-ups, analytics, and CSV export.
 
